@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop</title>
+
+    <link
+      rel="stylesheet"
+      href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Section 1 -->
+    <section id="header">
+      <a href="#"><img src="img/logo.png" class="logo" alt="" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li id="close">
+            <i class="fas fa-times"></i>
+          </li>
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <!-- <li><a class="nav-link" href="contact.html">Contact</a></li> -->
+          <li>
+            <a class="cart-icon">
+              <ion-icon name="card-outline"></ion-icon>
+              <span class="cart-item-count">0</span>
+            </a>
+          </li>
+        </ul>
+        <div id="mobile">
+          <i id="bar" class="fas fa-bars"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Banner -->
+    <section class="shop-banner">
+      <h1>
+        #Street<span style="color: brown; font-style: italic">Style</span>
+      </h1>
+      <p>Save more with coupons & up to 70% off!</p>
+    </section>
+
+    <!-- Section product shop -->
+    <section class="shop">
+      <h1 class="section-title">Our Products</h1>
+
+      <!-- Search Bar -->
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search products..." />
+
+        <i class="fas fa-search"></i>
+      </div>
+
+      <!-- Products starts -->
+      <div class="product-content">
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product1.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Casual Black polo</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product2.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Brown Hoodie</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product3.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Blue Sweatshirt</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product4.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Winter Jacket</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product5.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Rain Coat</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product6.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Gray Zipper jacket</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product7.jpg" alt="" />
+          </div>
+          <h2 class="product-title">Green sweatshirt</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-box">
+          <div class="image-box">
+            <img src="img/product8.jpg" alt="" />
+          </div>
+          <h2 class="product-title">yellow T-shirt</h2>
+          <div class="price-and-cart">
+            <span class="price">$100</span>
+            <button class="add-to-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Cart Drawer -->
+
+    <div class="cart">
+      <h2 class="cart-title">Your Cart</h2>
+
+      <div class="cart-content"></div>
+
+      <div class="total">
+        <span>Total</span>
+        <span class="total-price">$0</span>
+      </div>
+
+      <button class="buy-btn">Buy Now</button>
+
+      <span class="close-cart">✖</span>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
