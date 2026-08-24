@@ -179,34 +179,25 @@ if(document.querySelector(".shop")){
 
   // ===== REMOVE ITEM =====
 
-  function removeItem(index){
-
+  window.removeItem = (index) => {
     cartItems.splice(index, 1);
-
     renderCart();
-
   }
 
 
   // ===== INCREASE QUANTITY =====
 
-  window.increaseQty = function(index){
-
+  window.increaseQty = (index) => {
     cartItems[index].quantity++;
-
     renderCart();
-
   }
 
 
   // ===== DECREASE QUANTITY =====
 
-  window.decreaseQty = function(index){
-
+  window.decreaseQty = (index) => {
     if(cartItems[index].quantity > 1){
-
       cartItems[index].quantity--;
-
     }else{
 
       cartItems.splice(index, 1);

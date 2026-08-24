@@ -11,7 +11,6 @@ html {
 }
 
 /* Global Styles */
-
 h1 {
   font-size: 50px;
   line-height: 64px;
@@ -60,15 +59,12 @@ button.normal{
   outline: none;
   transition: 0.2s;
 }
-/*  styling starts*/
-
+/*  styling starts lets gooooooooooo*/
 body {
   width: 100%;
 }
 
-
 /* Header */
-
 #header{
   display: flex;
   align-items: center;
@@ -80,6 +76,12 @@ body {
   position: sticky;
   top: 0;
   left: 0;
+}
+
+.logo {
+    width: 150px;
+    height: 45px;
+    object-fit: contain;
 }
 
 #navbar{
@@ -218,19 +220,21 @@ body {
   font-size: 14px;
   width: 100%;
   border: 1px solid #ccc;
-  border-radius: 4px;
+  border-radius: 4px 0 0 4px; 
+  outline: none;
 }
 
 #newsletter button{
+  height: 50px;
   background-color: aqua;
   color: white;
-  padding: 10px 15px;
+  padding: 10px 20px;
   border: none;
-  border-radius: 4px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
 }
 
 /* Footer */
-
 footer{
   display: flex;
   flex-wrap: wrap;
@@ -291,7 +295,6 @@ footer .copyright{
 }
 /* ******************************************** */
 /* shop page */
-
 .shop-banner {
   height: 300px;
   background: url("img/banner/b1.jpg") no-repeat center;
@@ -339,7 +342,6 @@ footer .copyright{
 }
 
 /* Shop-product page */
-
 .shop{
   padding: 60px 9px 30px;
 }
@@ -484,13 +486,9 @@ footer .copyright{
 
 
 .cart-details button{
-
   padding: 4px 10px;
-
   margin-top: 8px;
-
   cursor: pointer;
-
 }
 
 .remove-cart{
@@ -545,110 +543,62 @@ footer .copyright{
   cursor: pointer;
 }
 
-
-
 /* ===== RESPONSIVE ===== */
 @media (max-width: 799px){
-
   #navbar{
-
     display: flex;
-
     flex-direction: column;
-
     align-items: flex-start;
-
     justify-content: flex-start;
-
     position: fixed;
-
     top: 0;
-
     right: -300px;
-
     width: 300px;
-
     height: 100vh;
-
     background: white;
-
     padding: 80px 0 0 20px;
-
     transition: 0.5s;
-
     z-index: 999;
-
   }
-
-
 
   #navbar.active{
-
     right: 0;
-
   }
-
-
 
   #navbar li:not(#close){
     padding: 8px;
     width: 100%;
     border: 1px solid #ccc;
     margin-bottom: 25px;
-
   }
-
-
 
   #mobile{
-
     display: flex;
-
     align-items: center;
-
   }
-
-
 
   #bar{
-
     font-size: 28px;
-
     cursor: pointer;
-
     color: black;
-
   }
 
-
-
   #close{
-
     display: block;
-
     border: none;
-
     position: absolute;
-
     top: 1px;
-
     left: 210px;
-
     font-size: 40px;
-
     color: black;
-
     cursor: pointer;
-
   }
 
   #close i{
     transition: color 0.3s ease;
   }
 
-
     #close i:hover{
       color: lightgreen;
      }
-
 }
